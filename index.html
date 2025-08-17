@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Project Implementation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Full Project Implementation</h1>
+  </header>
+
+  <!-- 1. Personal Portfolio -->
+  <section class="portfolio">
+    <h2>Personal Portfolio</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div id="about">
+      <h3>About Me</h3>
+      <p>Hello! I'm a web developer passionate about building responsive and interactive websites.</p>
+    </div>
+    <div id="projects">
+      <h3>Projects</h3>
+      <ul>
+        <li>Portfolio Website</li>
+        <li>To-Do List App</li>
+        <li>Product Listing Page</li>
+      </ul>
+    </div>
+    <div id="contact">
+      <h3>Contact</h3>
+      <p>Email: example@email.com</p>
+    </div>
+  </section>
+
+  <!-- 2. To-Do List App -->
+  <section class="todo">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button id="addTaskBtn">Add Task</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- 3. Product Listing -->
+  <section class="products">
+    <h2>Product Listing</h2>
+    <label for="filter">Filter by Category:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="electronics">Electronics</option>
+      <option value="clothing">Clothing</option>
+    </select>
+
+    <label for="sort">Sort by Price:</label>
+    <select id="sort">
+      <option value="low-high">Low to High</option>
+      <option value="high-low">High to Low</option>
+    </select>
+
+    <div id="productContainer"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
